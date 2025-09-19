@@ -1,0 +1,31 @@
+commit 16d6587e9dc4c50bc62b9dafc9f0b4c8da69da62
+Author: Rxchel12 <rachelaravena12@gmail.com>
+Date:   Thu Sep 18 21:02:17 2025 -0400
+
+    Revert "Created lab3_notes.txt with example text"
+    
+    This reverts commit ebc63b270426a432fc5731faad5795b1c076f140.
+
+commit ebc63b270426a432fc5731faad5795b1c076f140
+Author: Rxchel12 <rachelaravena12@gmail.com>
+Date:   Thu Sep 18 21:00:04 2025 -0400
+
+    Created lab3_notes.txt with example text
+
+commit b33c2c06c319680ac76680a483bffce54e9f35c5
+Author: Rxchel12 <rachelaravena12@gmail.com>
+Date:   Thu Sep 18 20:59:22 2025 -0400
+
+    Added comment to hostname file in experimental branch
+
+commit a510980e9b604a3fa3afca02fe8c2ad8fb688391
+Author: Rxchel12 <rachelaravena12@gmail.com>
+Date:   Thu Sep 18 12:36:40 2025 -0400
+
+    notes lab 3 branch
+
+commit b885918b692ba4058d2a0360a48d7315ff2bdb04
+Author: Rxchel12 <rachelaravena12@gmail.com>
+Date:   Thu Sep 18 12:30:10 2025 -0400
+
+    Initial commit
